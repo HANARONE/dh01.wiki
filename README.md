@@ -53,3 +53,13 @@
 - Payment_Behaviour   (지불행동) : 고객의 소비습관 유형
 - Monthly_Balance   (월잔액) : 고객의 월별 계좌 잔고
 - Credit_Score   (신용등급) : 최종적으로 산출한 고객의 신용 등급
+
+</br>
+
+## Modeling
+
+
+## Demo 
+
+## Members
+
