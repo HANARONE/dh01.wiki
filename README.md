@@ -69,7 +69,12 @@
 </br>
 
 ## Modeling
-
+- Decision Tree
+- Random Forest
+- KNN
+- Gaussion NB
+- XGB
+- 불균형 데이터 처리
 
 ## Demo 
 
