@@ -31,34 +31,38 @@
 
 ## Dataset
 
-- ID (ID) : 고유식별번호
-- Customer_ID   (고객 별 ID) : 고객별 고유식별번호
-- Month (해당 월) : 고객금융정보를 나타내는 해당 월
-- Name (성함) : 고객의 이름
-- Age (연령) : 고객의 나이
-- SSN (사회보장번호) : 고객의 사회보장번호
-- Occupation   (직업) : 고객의 직업
-- Annual_Income   (연 수입) : 고객의 연간 소득
-- Monthly_Inhand_Salary   (월 실수령 급여) : 고객의 월 실수령 급여
-- Num_Bank_Accounts   (계좌 수) : 고객이 보유한 은행계좌수
-- Num_Credit_Card   (신용카드 갯수) : 고객이 보유한 신용카드 수
-- Interest_Rate   (이자율) : 고객이 보유한 신용카드의 평균 이자율
-- Num_of_Loan   (대출 갯수) : 고객이 가입한 대출의 수
-- Type_of_Loan   (대출 종류) : 고객이 가입한 대출의 종류
-- Delay_from_due_date   (평균 연체일) : 고객이 납부일로부터 지연된 평균 일수
-- Num_of_Delayed_Payment   (평균 연체 횟수) : 고객의 납부 지연 횟수
-- Changed_Credit_Limit   (신용 한도 변화율) : 고객에게 부여된 신용한도의 변화율
-- Num_Credit_Inquiries   (신용조회횟수) : 고객 신용 정보 조회 횟수
-- Credit_Mix   (신용유형다양화) : 고객 보유 신용카드와 대출에 근거하여 평가한 신용등급
-- Outstanding_Debt   (미상환잔액) : 고객이 납부해야 할 상환 잔액
-- Credit_Utilization_Ratio   (신용카드 이용률) : 고객 지불 방식 중 신용카드가 차지하는 비율
-- Credit_History_Age   (신용거래기간) : 고객이 신용거래활동을 시작한 이후부터의 거래기간
-- Payment_of_Min_Amount   (월 할부금 상환 여부) : 월 단위기간동안 고객의 최소 할부액 지불 여부
-- Total_EMI_per_month   (월별 상환금액) : 고객이 실제로 납부한 월 할부금액
-- Amount_invested_monthly   (월 투자액) : 고객이 해당 월에 투자한 금액
-- Payment_Behaviour   (지불행동) : 고객의 소비습관 유형
-- Monthly_Balance   (월잔액) : 고객의 월별 계좌 잔고
-- Credit_Score   (신용등급) : 최종적으로 산출한 고객의 신용 등급
+| 컬럼명                                      | 설명                                                 |
+| ------------------------------------------- | ---------------------------------------------------- |
+| ID (ID)                                     | 고유식별번호                                         |
+| 고객 별 ID (Customer_ID)                    | 고객별 고유식별번호                                  |
+| 월 (Month)                                  | 고객금융정보를 나타내는 해당 월                      |
+| 성함 (Name)                                 | 고객의 이름                                          |
+| 연령 (Age)                                  | 고객의 나이                                          |
+| 사회보장번호 (SSN)                          | 고객의 사회보장번호                                  |
+| 직업 (Occupation)                           | 고객의 직업                                          |
+| 연 수입 (Annual_Income)                     | 고객의 연간 소득                                     |
+| 월 실수령 급여 (Monthly_Inhand_Salary)      | 고객의 월 실수령 급여                                |
+| 계좌 수 (Num_Bank_Accounts)                 | 고객이 보유한 은행계좌 수                            |
+| 신용카드 개수 (Num_Credit_Card)             | 고객이 보유한 신용카드 수                            |
+| 이자율 (Interest_Rate)                      | 고객이 보유한 신용카드의 평균 이자율                 |
+| 대출 개수 (Num_of_Loan)                     | 고객이 가입한 대출의 수                              |
+| 대출 종류 (Type_of_Loan)                    | 고객이 가입한 대출의 종류                            |
+| 평균 연체일 (Delay_from_due_date)           | 고객이 납부일로부터 지연된 평균 일수                 |
+| 평균 연체 횟수 (Num_of_Delayed_Payment)     | 고객의 납부 지연 횟수                                |
+| 신용 한도 변화율 (Changed_Credit_Limit)     | 고객에게 부여된 신용한도의 변화율                    |
+| 신용 조회 횟수 (Num_Credit_Inquiries)       | 고객 신용 정보 조회 횟수                             |
+| 신용 유형 다양화 (Credit_Mix)               | 고객 보유 신용카드와 대출에 근거하여 평가한 신용등급 |
+| 미상환 잔액 (Outstanding_Debt)              | 고객이 납부해야 할 상환 잔액                         |
+| 신용카드 이용률 (Credit_Utilization_Ratio)  | 고객 지불 방식 중 신용카드가 차지하는 비율           |
+| 신용거래기간 (Credit_History_Age)           | 고객이 신용거래활동을 시작한 이후부터의 거래기간     |
+| 월 할부금 상환 여부 (Payment_of_Min_Amount) | 월 단위기간동안 고객의 최소 할부액 지불 여부         |
+| 월별 상환금액 (Total_EMI_per_month)         | 고객이 실제로 납부한 월 할부금액                     |
+| 월 투자액 (Amount_invested_monthly)         | 고객이 해당 월에 투자한 금액                         |
+| 지불 행동 (Payment_Behaviour)               | 고객의 소비습관 유형                                 |
+| 월 잔액 (Monthly_Balance)                   | 고객의 월별 계좌 잔고                                |
+| 신용등급 (Credit_Score)                     | 최종적으로 산출한 고객의 신용 등급                   |
+
+
 
 </br>
 
