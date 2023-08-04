@@ -115,6 +115,7 @@
 - XGB
 - Extra Tree
 - 불균형 데이터 처리
+- 클러스터링
 
 ## Demo 
 
