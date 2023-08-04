@@ -95,7 +95,7 @@
 | 미상환 잔액 (Outstanding_Debt)              | 고객이 납부해야 할 상환 잔액                         |
 | 신용카드 이용률 (Credit_Utilization_Ratio)  | 고객 지불 방식 중 신용카드가 차지하는 비율           |
 | 신용거래기간 (Credit_History_Age)           | 고객이 신용거래활동을 시작한 이후부터의 거래기간     |
-| 월 할부금 상환 여부 (Payment_of_Min_Amount) | 월 단위기간동안 고객의 최소 할부액 지불 여부         |
+| 리볼빙 여부 (Payment_of_Min_Amount) | 월 단위기간동안 고객의 리볼빙 여부         |
 | 월별 상환금액 (Total_EMI_per_month)         | 고객이 실제로 납부한 월 할부금액                     |
 | 월 투자액 (Amount_invested_monthly)         | 고객이 해당 월에 투자한 금액                         |
 | 지불 행동 (Payment_Behaviour)               | 고객의 소비습관 유형                                 |
